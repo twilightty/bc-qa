@@ -1,8 +1,6 @@
 ---
-{"publish":true,"created":"2025-10-14T11:39:30.252+07:00","modified":"2025-10-14T14:19:05.948+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T11:39:30.252+07:00","modified":"2025-10-14T15:20:21.772+07:00","cssclasses":""}
 ---
-
-[[Công ty đóng tàu Thái Bình Dương/Research phần mềm tương đương/Research phần mềm tương đương]]
 
 1. ProjectLibre: Bản sao Hoàn hảo nhất
 

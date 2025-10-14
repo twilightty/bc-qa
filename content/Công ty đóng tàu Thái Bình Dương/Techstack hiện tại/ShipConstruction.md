@@ -1,8 +1,7 @@
 ---
-{"publish":true,"created":"2025-10-14T10:25:18.550+07:00","modified":"2025-10-14T14:18:56.446+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T10:25:18.550+07:00","modified":"2025-10-14T15:21:28.100+07:00","cssclasses":""}
 ---
 
-[[Công ty đóng tàu Thái Bình Dương/Techstack hiện tại/Techstack hiện tại]]
 # Khái quát về phần mềm
 
   
@@ -154,14 +153,6 @@ Tài liệu tham khảo
 **Tạo dự án mới:** https://www.youtube.com/watch?v=VAGyyiGKBYU&t=70s
 
 **Tài liệu nghiên cứu phần mềm và áp dụng:** https://khcn.vimaru.edu.vn/sites/khcn.vimaru.edu.vn/files/81_nghien_cua_ung_dung.pdf
-
-Kết quả trao đổi
-
-**Anh đã nói rõ rằng:**
-
-“Họ đang có phần mềm thiết kế tàu của nước ngoài rồi. Chủ yếu nhắc đến phần ngoài (kế hoạch, nhân sự, nhập liệu, quy trình) thôi. Hiện nay họ đang sử dụng các phần mềm rời rạc như Excel, Zalo để làm những việc đó.”
-
-Sau đó, trong phần báo cáo đề xuất, em đã ghi lại chính xác đoạn đó ở mục “Hệ thống lõi hiện có của Công ty Thái Bình Dương”, nội dung như sau:
 
 Hệ thống lõi hiện có của **Công ty Thái Bình Dương**
 

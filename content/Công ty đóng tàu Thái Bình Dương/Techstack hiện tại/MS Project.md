@@ -1,8 +1,7 @@
 ---
-{"publish":true,"created":"2025-10-14T10:16:46.121+07:00","modified":"2025-10-14T14:19:00.457+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T10:16:46.121+07:00","modified":"2025-10-14T15:20:45.033+07:00","cssclasses":""}
 ---
 
-[[Công ty đóng tàu Thái Bình Dương/Techstack hiện tại/Techstack hiện tại]]
 **MICROSOFT PROJECT**
 
 Project là ứng dụng được phát triển bởi Microsoft với mục tiêu hỗ trợ quản lý, xây dựng lịch trình và phân bổ tài nguyên cho các dự án. Bên cạnh đó, ứng dụng này cũng hỗ trợ xác định, sắp xếp các nhiệm vụ theo thứ tự.

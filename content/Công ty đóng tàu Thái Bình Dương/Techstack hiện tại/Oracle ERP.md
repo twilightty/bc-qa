@@ -1,8 +1,6 @@
 ---
-{"publish":true,"created":"2025-10-14T11:45:35.379+07:00","modified":"2025-10-14T14:18:58.434+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T11:45:35.379+07:00","modified":"2025-10-14T15:20:39.888+07:00","cssclasses":""}
 ---
-
-[[Công ty đóng tàu Thái Bình Dương/Techstack hiện tại/Techstack hiện tại]]
 
 Oracle ERP được xây dựng theo cấu trúc module, cho phép doanh nghiệp lựa chọn và triển khai các chức năng phù hợp với nhu-cầu của mình. Các module chính bao gồm:
 

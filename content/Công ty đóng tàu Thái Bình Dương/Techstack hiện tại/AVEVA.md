@@ -1,8 +1,7 @@
 ---
-{"publish":true,"created":"2025-10-14T10:09:42.714+07:00","modified":"2025-10-14T14:19:02.782+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T10:09:42.714+07:00","modified":"2025-10-14T15:20:48.400+07:00","cssclasses":""}
 ---
 
-[[Công ty đóng tàu Thái Bình Dương/Techstack hiện tại/Techstack hiện tại]]
 ## Tiểu sử và thông tin công ty
 AVEVA là một tập đoàn công nghệ đa quốc gia của Anh, chuyên cung cấp phần mềm công nghiệp cho các ngành kỹ thuật và công nghiệp. Công ty có trụ sở chính tại Cambridge, Vương quốc Anh và hiện là công ty con của Schneider Electric.
 

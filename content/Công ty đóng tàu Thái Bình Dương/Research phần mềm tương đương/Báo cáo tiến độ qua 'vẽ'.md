@@ -1,8 +1,6 @@
 ---
-{"publish":true,"created":"2025-10-14T10:18:15.550+07:00","modified":"2025-10-14T14:19:07.848+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T10:18:15.550+07:00","modified":"2025-10-14T15:20:18.203+07:00","cssclasses":""}
 ---
-
-[[Công ty đóng tàu Thái Bình Dương/Research phần mềm tương đương/Research phần mềm tương đương]]
 
 Qua tìm hiểu, có thể thấy phần vẽ ở [[Công ty đóng tàu Thái Bình Dương/Vấn đề/Vấn đề]] gần tương đương với triển khai một hệ thống để vẽ dưới dạng tương tự như Whiteboard, sau khi đã triển khai xong, có thể xem xét hỗ trợ lấy dữ liệu qua Grafana để báo cáo.
 
