@@ -1,5 +1,5 @@
 ---
-{"publish":true,"created":"2025-10-14T10:25:18.550+07:00","modified":"2025-10-14T15:21:28.100+07:00","cssclasses":""}
+{"publish":true,"created":"2025-10-14T10:25:18.550+07:00","modified":"2025-10-14T15:24:19.347+07:00","cssclasses":""}
 ---
 
 # Khái quát về phần mềm
@@ -153,54 +153,3 @@ Tài liệu tham khảo
 **Tạo dự án mới:** https://www.youtube.com/watch?v=VAGyyiGKBYU&t=70s
 
 **Tài liệu nghiên cứu phần mềm và áp dụng:** https://khcn.vimaru.edu.vn/sites/khcn.vimaru.edu.vn/files/81_nghien_cua_ung_dung.pdf
-
-Hệ thống lõi hiện có của **Công ty Thái Bình Dương**
-
-**Công ty hiện đang sử dụng hai phần mềm chính:**
-
-  
-
-**a) ShipConstructor**
-
-Là phần mềm CAD/CAM chuyên dụng dành cho thiết kế và triển khai kỹ thuật tàu thủy (Computer-Aided Design / Computer-Aided Manufacturing).
-
-Cho phép tạo và quản lý bản vẽ 2D và 3D, tự động hóa quá trình cắt, hàn, định vị, và tổ hợp kết cấu tàu.
-
-Tích hợp trực tiếp với AutoCAD, giúp xuất bản vẽ chi tiết và dữ liệu gia công CNC.
-
-Dữ liệu thiết kế có thể dùng để mô phỏng và quản lý sản xuất trong môi trường 3D model-based design.
-
-**Ưu điểm:**
-
-Độ chính xác cao, theo chuẩn quốc tế (IMO, IACS).
-
-Quản lý toàn bộ vòng đời thiết kế của con tàu (Structure, Outfitting, Piping, HVAC…).
-
-  
-
-Có thể xuất dữ liệu cho hệ thống sản xuất và kiểm soát chất lượng (QC).
-
-  
-
-**Hạn chế (và cũng là cơ hội cho EinsLight):**
-
-  
-
-ShipConstructor mạnh về kỹ thuật lõi, nhưng không bao quát phần kế hoạch, nhân sự, vật tư, hay báo cáo.
-
-Dữ liệu thiết kế chưa được chia sẻ hiệu quả cho các phòng ban khác (Kế hoạch, Vật tư, QC, Quản lý xưởng).
-
-Khi sản xuất muốn phản hồi lỗi hoặc phát sinh trên bản vẽ, hiện vẫn phải in giấy, tô màu, gửi ảnh qua Zalo → mất liên kết dữ liệu.
-
-
-🔹 Em đã bổ sung nhận định trong báo cáo:
-
-“ShipConstructor và Oracle ERP là hai trụ cột kỹ thuật lõi do đối tác quốc tế yêu cầu. Đây là nền tảng vững chắc, tuy nhiên chưa tạo được sự kết nối xuyên suốt giữa khâu thiết kế – sản xuất – quản trị. **EinsLight** đề xuất xây lớp tích hợp trung gian (Integration Layer) để giúp dữ liệu của ShipConstructor được phản hồi, chia sẻ và theo dõi tiến độ theo thời gian thực.”
-
-**Nội dung:**
-
-Ghi chú ngắn phần mềm ShipConstructor loại CAD/CAM chuyên dụng cho đóng tàu dùng để thiết kế 2D/3D, bản vẽ kỹ thuật, xuất dữ liệu CNC .
-
-Ưu điểm:Chính xác, theo chuẩn quốc tế, mạnh về kỹ thuật lõi
-
-Hạn chế: Không quản lý kế hoạch, vật tư, nhân sự, báo cáo,cơ hội EinsLight làm Integration Layer để phản hồi – chia sẻ – hiển thị tiến độ 3D realtime.
